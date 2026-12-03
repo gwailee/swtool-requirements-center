@@ -1,7 +1,19 @@
 {
   "format": 1,
-  "current_version": "1.5.2",
+  "current_version": "1.5.3",
   "releases": [
+    {
+      "platform": "source",
+      "version": "1.5.3",
+      "released_at": "2026-12-03",
+      "features": [
+        "需求中心入口及配置页统一命名为“需求互联”"
+      ],
+      "notes": "同步主站插件、独立版及使用指南中的显示名称。",
+      "url": "https://swtool.com/plugins/requirements-center/api/tools/source",
+      "sha256": null,
+      "size": null
+    },
     {
       "platform": "source",
       "version": "1.5.2",

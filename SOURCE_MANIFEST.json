@@ -55,7 +55,7 @@
     {
       "path": "plugins/requirements-center/plugin.json",
       "size": 948,
-      "sha256": "687e80e03a9b2a1c733bc5a0b2398b4cf3ac6c1cdb14f9cfe582cc56f5795a5a"
+      "sha256": "6b77dbce15ac6f607eb2b5c91aaca5ce8c962f6690ba0f94cbb7734a52730023"
     },
     {
       "path": "plugins/requirements-center/tickets.swtool.html",
@@ -149,13 +149,13 @@
     },
     {
       "path": "release/releases.json",
-      "size": 14504,
-      "sha256": "6271e163123d158e2f667b0770661b31197a7fcdfd8a6270cc2381203efed37f"
+      "size": 14915,
+      "sha256": "a33668a2de545bcb620e79cd610b0221a0a1445c6c9eef6cbbda79b2b023652e"
     },
     {
       "path": "web/index.html",
-      "size": 6423,
-      "sha256": "3c2fa0866320958eea50d356a70ce2eca530a82ae8c12bf1960f114d30e7782a"
+      "size": 6420,
+      "sha256": "a424932928edc6bc4cc4191d06f2612268922b889b011c141f6f8c7028784af1"
     },
     {
       "path": "web/plugin-manager.css",
@@ -195,7 +195,7 @@
     {
       "path": "web/requirements-guide.md",
       "size": 13547,
-      "sha256": "4cd184b08b126d0e7846affadc00c62deaca93c18a6470409d2331a75639ac48"
+      "sha256": "45bbc5e298b3116a53a3ea0679c4d7a6e35813588a7ca28a1d35dadb1b076435"
     },
     {
       "path": "web/requirements-host.js",
@@ -209,23 +209,23 @@
     },
     {
       "path": "web/requirements-hub.html",
-      "size": 15100,
-      "sha256": "1aeef8e41c1402d0c8dbf0a772bc12182b604f2dd65b90fd7d953a09837113bb"
+      "size": 15097,
+      "sha256": "59a879eec8300009cd2acd49139ac1788bf209872ec286e2d20eccded013cd13"
     },
     {
       "path": "web/requirements-center-create.html",
-      "size": 5488,
-      "sha256": "af74a0b817a19bad1eaa48b2197eecc7f7473690d0d9f713f626304f6d3c424d"
+      "size": 5485,
+      "sha256": "4006b38712fb72e1df87e9680051fe14f1b309783daddfde4da43a428729348a"
     },
     {
       "path": "web/requirements-center.html",
-      "size": 6423,
-      "sha256": "3c2fa0866320958eea50d356a70ce2eca530a82ae8c12bf1960f114d30e7782a"
+      "size": 6420,
+      "sha256": "a424932928edc6bc4cc4191d06f2612268922b889b011c141f6f8c7028784af1"
     },
     {
       "path": "web/requirements-hub.js",
       "size": 130866,
-      "sha256": "ae726a17b3b3356eaa6e1a17ec3f745bc31bd48d2106132d87df38fe2e14c6ae"
+      "sha256": "ebdbc596cb190037e863e82cef6a019f764def5bcb594819882b8a76caed2232"
     },
     {
       "path": "web/requirements-release.js",
@@ -856,8 +856,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 4638,
-      "sha256": "96707d908556a669a7047c3836052f615fa7b55a0d9938794d11426fa799001d"
+      "size": 4751,
+      "sha256": "b1de8573b79f67e8c6041f604913f7b73d77a8975501bbfc3b05501c07a9a9dc"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
